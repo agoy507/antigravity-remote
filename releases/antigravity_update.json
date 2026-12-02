@@ -1,0 +1,13 @@
+{
+  "versionCode": 3,
+  "versionName": "1.2.0",
+  "apkUrl": "https://files.agoy507.my.id/download.php?f=APK%2FAntigravityRemote.apk",
+  "fileSizeBytes": 57289036,
+  "sha256": "37f7a7581c268b2a40572be781e98e0683e53804c46b75ebefb0a31bc1b34d15",
+  "mandatory": false,
+  "releasedAt": "2026-12-02",
+  "changelog": [
+    "Menambahkan fitur Buka Folder Project di PC dengan browser direktori & opsi buka langsung di Antigravity IDE",
+    "Menambahkan fitur Buat Project Baru langsung dari drawer APK ke folder PC pilihan"
+  ]
+}

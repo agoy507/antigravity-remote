@@ -1,0 +1,46 @@
+========================================================================
+ANTIGRAVITY REMOTE BRIDGE - PANDUAN PENGGUNAAN (LINUX)
+========================================================================
+
+1. PERSIAPAN & CARA MENJALANKAN:
+   Ekstrak arsip AntigravityBridge_Linux_x86_64.tar.gz ke folder pilihan
+   Anda, lalu beri izin eksekusi jika perlu:
+     tar -xzf AntigravityBridge_Linux_x86_64.tar.gz
+     cd AntigravityBridge_Linux
+     chmod +x antigravity_bridge run_bridge.sh enable_autostart.sh disable_autostart.sh
+
+   Jalankan dari folder project Anda (atau tentukan --workspace):
+     ./run_bridge.sh --workspace /path/ke/project
+     # atau langsung binary mandiri (x86_64 glibc 2.36+):
+     ./antigravity_bridge --workspace /path/ke/project --port 8765
+
+   Opsi CLI yang tersedia:
+     --workspace, -w  Direktori project awal (default: direktori saat ini)
+     --port, -p       Port HTTP/WS Bridge (default: 8765)
+     --host           Bind address (default: 0.0.0.0)
+     --app-data-dir   Override folder ~/.gemini/antigravity
+
+2. PAIRING & CLOUD RELAY VPS:
+   - Buka http://127.0.0.1:8765 di browser (atau cek log terminal untuk PIN
+     Pairing 6 digit).
+   - Konfigurasi Cloud Relay disimpan di ~/.gemini/antigravity/bridge_config.json
+     sehingga PIN & koneksi Relay bertahan saat restart.
+
+3. AUTOSTART SYSTEMD (HEADLESS SERVER / DESKTOP):
+     ./enable_autostart.sh /path/ke/project
+   Agar service tetap berjalan walau sesi SSH ditutup:
+     sudo loginctl enable-linger "$USER"
+   Untuk mematikan autostart:
+     ./disable_autostart.sh
+
+4. DUKUNGAN ANTIGRAVITY IDE & ANTIGRAVITY CLI (agy):
+   - Antigravity IDE / Remote-SSH Server di Linux: mendukung penuh tab
+     Prompt, ask_question interaktif, daftar project, Files, Console, System.
+   - Antigravity CLI (`agy`):
+     * Jika daemon hub aktif di ~/.gemini/antigravity/daemon atau
+       ~/.gemini/antigravity-cli/daemon, Bridge terhubung otomatis.
+     * Jika `agy` terpasang tanpa IDE GUI, prompt dari tab Prompt otomatis
+       diteruskan melalui fallback `agy -p` dan hasilnya dikirim ke HP.
+     * Sesi TUI interaktif penuh (`agy` REPL) belum didukung di PTY tab Console
+       (gunakan perintah one-shot di tab Console atau `agy -p` di tab Prompt).
+========================================================================

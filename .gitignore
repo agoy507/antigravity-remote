@@ -1,0 +1,45 @@
+# Binaries, packages & releases
+*.apk
+*.aab
+*.exe
+*.zip
+*.tar.gz
+*.tgz
+
+# Python / PyInstaller
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+_pyi_dist/
+_pyi_build/
+build/
+dist/
+.venv/
+venv/
+
+# Flutter / Android
+mobile_client/build/
+mobile_client/.dart_tool/
+mobile_client/.flutter-plugins
+mobile_client/.flutter-plugins-dependencies
+mobile_client/.idea/
+mobile_client/*.iml
+mobile_client/android/.gradle/
+mobile_client/android/.kotlin/
+mobile_client/android/app/debug/
+mobile_client/android/app/profile/
+mobile_client/android/app/release/
+mobile_client/android/captures/
+mobile_client/android/gradlew
+mobile_client/android/gradlew.bat
+mobile_client/android/local.properties
+mobile_client/android/key.properties
+*.jks
+*.keystore
+
+# Local runtime config & secrets
+.env
+bridge_config.json
+remote_projects.json
+.DS_Store

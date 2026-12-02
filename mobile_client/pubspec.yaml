@@ -1,0 +1,28 @@
+name: ag_remote_client
+description: Mobile Remote Client for Antigravity AI Assistant
+publish_to: 'none'
+version: 1.2.0+3
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+  flutter: '>=3.10.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  http: ^1.2.0
+  web_socket_channel: ^3.0.0
+  flutter_markdown: ^0.7.3
+  intl: ^0.19.0
+  shared_preferences: ^2.2.2
+  flutter_local_notifications: 17.2.4
+  file_picker: ^13.3.2
+  image_picker: ^1.2.4
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true

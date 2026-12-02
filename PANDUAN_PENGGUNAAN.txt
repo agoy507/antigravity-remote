@@ -1,0 +1,26 @@
+========================================================================
+ANTIGRAVITY REMOTE BRIDGE - PANDUAN PENGGUNAAN (PC WINDOWS)
+========================================================================
+
+1. CARA MENJALANKAN BRIDGE:
+   - Cukup double-click file "run_bridge.bat" (atau langsung "antigravity_bridge.exe").
+   - Sebuah console/tray akan muncul dengan ikon Antigravity di dekat jam Windows.
+   - Buka browser di PC dan buka: http://127.0.0.1:8765
+   - Anda akan melihat 6 Digit Pairing PIN (Semi-Permanen).
+
+2. CARA MENGHUBUNGKAN DARI HP (ANTIGRAVITY REMOTE APK):
+   - Pastikan HP dan PC berada dalam 1 jaringan Wi-Fi / LAN yang sama.
+   - Buka aplikasi Antigravity Remote di HP Android Anda.
+   - Masukkan IP PC Anda (misalnya: 10.0.0.12 atau 192.168.1.x).
+   - Masukkan 6 Digit Pairing PIN yang tertera di PC.
+   - Tekan "Hubungkan".
+
+3. AUTOSTART SAAT PC MENYALA:
+   - Jalankan "enable_autostart.bat" untuk mengaktifkan autostart bridge saat Windows dinyalakan.
+   - Jalankan "disable_autostart.bat" jika ingin menonaktifkannya.
+
+4. FITUR TERBARU (v2.2):
+   - Mendukung resolusi interaktif `ask_question` ConnectRPC langsung dari HP.
+   - PIN Pairing Semi-Permanen (tidak akan expired/berubah-ubah sendiri).
+   - Sinkronisasi realtime transcript dan monitoring beban CPU/RAM PC.
+========================================================================
